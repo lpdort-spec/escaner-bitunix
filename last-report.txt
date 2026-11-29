@@ -26,5 +26,5 @@ misops=2026-11-29
 vigiahoy=2026-11-29
 vigia={"IREN":{"bar":"2026-11-27","tv":"Venta","px":13.61},"BTC":{"bar":"2026-11-28","tv":"Venta","px":59321.4219},"ETH":{"bar":"2026-11-28","tv":"Venta","px":1645.991}}
 sw1=498886
-arq=498886:75
+arq=498886:150
 ball=45d26f28|ETH|S,7fdafde5|ZEC|S,45d26f28|BTC|S,8af700ba|BTC|L,ebe126ad|BTC|S,64b766b0|BTC|L,a9b95f2a|HYPE|L,ecb63caa|ETH|S,519c721d|BTC|S,7fdafde5|HYPE|S,df954bbe|BTC|S,ecb63caa|SOL|S,15a4f009|ETH|S,64b766b0|ETH|L,7fdafde5|BTC|S,3dc90837|SOL|S,45d26f28|HYPE|S,af0fdd39|HYPE|L,df954bbe|ETH|S,fc27136e|BTC|S,082e843a|HYPE|L,77375a8c|HYPE|L,fc27136e|SOL|S,7fdafde5|SOL|S,fc667adb|ZEC|S,7fdafde5|ETH|S,10e14ba2|BTC|L
