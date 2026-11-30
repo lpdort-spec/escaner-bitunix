@@ -1,31 +1,31 @@
-﻿📈 BACKTEST SEMANAL · 2026-11-23
+﻿📈 BACKTEST SEMANAL · 2026-11-30
 Datos reales de Bitunix: 98 series · historia ~100 días en 1h y ~233 días en 4h · comisiones 0,10-0,15% incluidas.
 Esperanza = ganancia media por operación en R (1R = lo que arriesgas hasta el SL), cerrando un tercio en TP1, TP2 y TP3. 'Fuera de muestra' = último 40% del tiempo.
 
 ▶ ACTUAL (la que usa el bot)
-   1h: 33 operaciones · llegan a 1,5R el 58% · esperanza +0.49R · fuera de muestra +0.52R
-   4h: 55 operaciones · llegan a 1,5R el 62% · esperanza +0.49R · fuera de muestra +0.83R
+   1h: 32 operaciones · llegan a 1,5R el 56% · esperanza +0.45R · fuera de muestra +0.41R
+   4h: 57 operaciones · llegan a 1,5R el 58% · esperanza +0.35R · fuera de muestra +0.74R
 ▶ volumen minimo x2.5
-   1h: 22 operaciones · llegan a 1,5R el 64% · esperanza +0.55R · fuera de muestra +0.45R
-   4h: 25 operaciones · llegan a 1,5R el 68% · esperanza +0.66R · fuera de muestra +1.45R
+   1h: 23 operaciones · llegan a 1,5R el 65% · esperanza +0.62R · fuera de muestra +0.74R
+   4h: 26 operaciones · llegan a 1,5R el 58% · esperanza +0.40R · fuera de muestra +1.14R
 ▶ SL minimo 1.5%
-   1h: 12 operaciones · llegan a 1,5R el 75% · esperanza +0.68R · fuera de muestra +1.29R
-   4h: 28 operaciones · llegan a 1,5R el 61% · esperanza +0.44R · fuera de muestra +1.08R
+   1h: 7 operaciones · llegan a 1,5R el 57% · esperanza +0.19R · fuera de muestra +0.95R
+   4h: 29 operaciones · llegan a 1,5R el 52% · esperanza +0.24R · fuera de muestra +0.79R
 ▶ rango de 10 velas
-   1h: 39 operaciones · llegan a 1,5R el 64% · esperanza +0.61R · fuera de muestra +0.35R
-   4h: 63 operaciones · llegan a 1,5R el 60% · esperanza +0.42R · fuera de muestra +0.89R
+   1h: 33 operaciones · llegan a 1,5R el 61% · esperanza +0.49R · fuera de muestra +0.41R
+   4h: 68 operaciones · llegan a 1,5R el 56% · esperanza +0.28R · fuera de muestra +0.72R
 ▶ sin filtro de tendencia
-   1h: 68 operaciones · llegan a 1,5R el 54% · esperanza +0.34R · fuera de muestra +0.22R
-   4h: 114 operaciones · llegan a 1,5R el 57% · esperanza +0.35R · fuera de muestra +0.74R
+   1h: 62 operaciones · llegan a 1,5R el 55% · esperanza +0.37R · fuera de muestra +0.31R
+   4h: 113 operaciones · llegan a 1,5R el 52% · esperanza +0.21R · fuera de muestra +0.59R
 ▶ entrada a mercado (comparacion)
-   1h: 235 operaciones · llegan a 1,5R el 35% · esperanza -0.29R · fuera de muestra -0.15R
-   4h: 197 operaciones · llegan a 1,5R el 47% · esperanza +0.08R · fuera de muestra +0.39R
+   1h: 233 operaciones · llegan a 1,5R el 39% · esperanza -0.18R · fuera de muestra -0.01R
+   4h: 205 operaciones · llegan a 1,5R el 45% · esperanza +0.04R · fuera de muestra +0.23R
 ▶ barrido de liquidez (experimental)
-   1h: 105 operaciones · llegan a 1,5R el 42% · esperanza -0.03R · fuera de muestra +0.06R
-   4h: 86 operaciones · llegan a 1,5R el 38% · esperanza -0.08R · fuera de muestra -0.13R
+   1h: 105 operaciones · llegan a 1,5R el 47% · esperanza +0.08R · fuera de muestra +0.10R
+   4h: 82 operaciones · llegan a 1,5R el 37% · esperanza -0.13R · fuera de muestra -0.12R
 
 ✅ VEREDICTO: la configuración actual sigue con esperanza positiva en 1h y 4h, también fuera de muestra.
-Semana anterior (2026-11-16): 1h +0.41R · 4h +0.49R   →   ahora: 1h +0.49R · 4h +0.49R
+Semana anterior (2026-11-23): 1h +0.50R · 4h +0.49R   →   ahora: 1h +0.45R · 4h +0.35R
 
 📊 ACIERTOS REALES DEL BOT (señales enviadas, evaluadas con las velas posteriores):
 RESULTADOS DE LAS SEÑALES (descontando comisiones)
