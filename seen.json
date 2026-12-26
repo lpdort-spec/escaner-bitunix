@@ -1,14 +1,13 @@
 ﻿[
-    "MINIMAXUSDT-4h-1798070400000",
+    "XMRUSDT-4h-1798228800000",
     {
         "value":  [
-                      "HYPEUSDT-4h-1797969600000",
+                      "MINIMAXUSDT-4h-1798070400000",
                       {
-                          "value":  "SQQQUSDT-4h-1796918400000 ",
-                          "Count":  2
-                      },
-                      "MEMEUSDT-4h-1797969600000"
+                          "value":  "HYPEUSDT-4h-1797969600000  MEMEUSDT-4h-1797969600000",
+                          "Count":  3
+                      }
                   ],
-        "Count":  3
+        "Count":  2
     }
 ]
